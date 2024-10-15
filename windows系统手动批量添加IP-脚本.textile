@@ -11,7 +11,7 @@ $baseIp = $startIp.Substring(0, $startIp.LastIndexOf('.') + 1)
 for ($i = $startLastOctet; $i -le $endLastOctet; $i++) {
     $ipAddress = "$baseIp$i"
     try {
-        # 添加 IP 地址
+        #添加 IP 地址
         New-NetIPAddress -IPAddress $ipAddress -PrefixLength $prefixLength -InterfaceAlias $interfaceAlias -ErrorAction Stop
         Write-Host "成功添加 IP 地址: $ipAddress"
     } catch {
