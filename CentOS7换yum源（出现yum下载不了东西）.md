@@ -1,4 +1,5 @@
 1.参考链接[https://blog.csdn.net/qq_52545155/article/details/137229782](https://blog.csdn.net/qq_52545155/article/details/137229782)
+
 2.如果为新装机器，直接使用下面语句即可,注意按顺序执行即可
 ```
 cd /etc/yum.repos.d
