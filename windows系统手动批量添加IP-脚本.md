@@ -20,7 +20,10 @@ for ($i = $startLastOctet; $i -le $endLastOctet; $i++) {
 }
 
 
+
+
 1. 打开 PowerShell，以管理员身份运行。
 2. 将上面的脚本复制并粘贴到 PowerShell 窗口中。
 3. 根据需要修改 $interfaceAlias 变量，以匹配你的实际网络接口名称（可以通过运行 Get-NetAdapter 来查看可用的网络接口）。
 4. 运行脚本后，它将根据指定的 IP 范围和掩码批量添加 IP 地址。
+***
