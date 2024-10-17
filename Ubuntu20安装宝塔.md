@@ -12,3 +12,6 @@
 
 
 5.云服务器器需要放行端口，物理服务器不用.
+
+6.浏览器访问一下即可，出现不安全是因为没安装ssl证书
+![image](https://github.com/user-attachments/assets/38a08ac8-e4e8-4f64-ab51-52522badf0eb)
