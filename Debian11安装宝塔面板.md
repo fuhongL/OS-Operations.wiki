@@ -8,5 +8,7 @@
 
 3.安装完毕后，根据提示在云服务器安全组放行端口，如果您是虚拟机或者物理服务器则不用
 
+![image](https://github.com/user-attachments/assets/44a13a1c-95fc-446d-a27e-d42238209fba)
+
 4.将链接地址复制到浏览器打开即可
 
